@@ -115,3 +115,4 @@ with gr.Blocks(title="Family Folktale Weaver") as demo:
 
 if __name__ == "__main__":
     demo.launch()
+# good enough
